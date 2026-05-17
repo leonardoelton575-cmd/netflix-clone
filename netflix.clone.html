@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Netflix Clone</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial;
+    }
+
+    body {
+      background: black;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      position: absolute;
+      width: 100%;
+    }
+
+    .logo {
+      color: red;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .entrar {
+      background: red;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }    .banner {
+      height: 100vh;
+      background-image: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba');
+      background-size: cover;
+      background-position: center;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .conteudo {
+      background: rgba(0,0,0,0.7);
+      padding: 40px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    input {
+      padding: 15px;
+      width: 300px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .comecar {
+      padding: 15px 20px;
+      border: none;
+      background: red;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .filmes {
+
+  padding: 40px;
+
+}
+
+.filmes h2 {
+
+  margin-bottom: 20px;
+
+}
+
+.lista {
+
+  display: flex;
+
+  gap: 20px;
+
+  overflow-x: auto;
+
+}
+
+.lista img {
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+
+}
+
+.lista img:hover {
+
+  transform: scale(1.05);
+
+}   
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+      NETFLIX
+    </div>
+
+    <button class="entrar">
+      Entrar
+    </button>
+
+  </header>
+
+  <section class="banner">
+
+    <div class="conteudo">
+
+      <h1>
+        Filmes, séries e muito mais
+      </h1>
+
+      <p>
+        Assista onde quiser.
+      </p>
+
+      <input type="text" placeholder="Email">
+
+      <button class="comecar" onclick="clicou()">
+        Começar
+      </button>
+
+    </div>
+
+  </section>
+
+  <script>
+
+    function clicou() {
+
+      alert("Bem-vindo 😎")
+
+    }
+    </script>
+    <section class="filmes">
+
+  <h2>Populares</h2>
+
+  <div class="lista">
+
+    <img src="https://picsum.photos/300/170?1">
+
+    <img src="https://picsum.photos/300/170?2">
+
+    <img src="https://picsum.photos/300/170?3">
+
+    <img src="https://picsum.photos/300/170?4">
+
+  </div>
+
+</section>
+
+  </script>
+
+</body>
+
+</html>  
